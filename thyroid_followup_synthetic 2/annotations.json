@@ -1,0 +1,442 @@
+{
+  "data_origin": "Procedural synthetic thyroid phantom; no clinical images or patient data",
+  "width_px": 560,
+  "height_px": 320,
+  "coordinate_format": "[x, y], top-left origin, zero indexed",
+  "lesion_A_simulator_3d_long_axis_mm": 17.2,
+  "lesion_A_growth_simulated": false,
+  "frames": [
+    {
+      "frame_id": "S00",
+      "simulated_month": 0,
+      "image": "images/S00.png",
+      "overlay": "overlays/S00.png",
+      "view": "longitudinal",
+      "description": "Baseline with off-center long-axis slice",
+      "simulator_slice_offset_mm": 3.8,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S00_A.png",
+        "B": "masks/S00_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          238,
+          164
+        ],
+        "B": [
+          405,
+          188
+        ]
+      },
+      "selected_nodule_id": "A",
+      "reference_calipers_xy": [
+        [
+          177,
+          164
+        ],
+        [
+          299,
+          164
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          177,
+          164
+        ],
+        [
+          299,
+          164
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        0.0,
+        0.0
+      ],
+      "simulated_observed_length_mm": 12.2,
+      "border_assessable": true
+    },
+    {
+      "frame_id": "S01",
+      "simulated_month": 6,
+      "image": "images/S01.png",
+      "overlay": "overlays/S01.png",
+      "view": "longitudinal",
+      "description": "Repeat slice at the same offset",
+      "simulator_slice_offset_mm": 3.8,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S01_A.png",
+        "B": "masks/S01_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          242,
+          164
+        ],
+        "B": [
+          409,
+          188
+        ]
+      },
+      "selected_nodule_id": "A",
+      "reference_calipers_xy": [
+        [
+          181,
+          164
+        ],
+        [
+          303,
+          164
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          181,
+          164
+        ],
+        [
+          303,
+          164
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        0.0,
+        0.0
+      ],
+      "simulated_observed_length_mm": 12.2,
+      "border_assessable": true
+    },
+    {
+      "frame_id": "S02",
+      "simulated_month": 6,
+      "image": "images/S02.png",
+      "overlay": "overlays/S02.png",
+      "view": "longitudinal",
+      "description": "Same lesion, slice closer to its center",
+      "simulator_slice_offset_mm": 3.0,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S02_A.png",
+        "B": "masks/S02_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          235,
+          164
+        ],
+        "B": [
+          402,
+          188
+        ]
+      },
+      "selected_nodule_id": "A",
+      "reference_calipers_xy": [
+        [
+          163,
+          164
+        ],
+        [
+          307,
+          164
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          163,
+          164
+        ],
+        [
+          307,
+          164
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        -0.1,
+        -0.1
+      ],
+      "simulated_observed_length_mm": 14.4,
+      "border_assessable": true
+    },
+    {
+      "frame_id": "S03",
+      "simulated_month": 12,
+      "image": "images/S03.png",
+      "overlay": "overlays/S03.png",
+      "view": "longitudinal",
+      "description": "Same lesion, slice closer to its center",
+      "simulator_slice_offset_mm": 2.0,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S03_A.png",
+        "B": "masks/S03_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          240,
+          164
+        ],
+        "B": [
+          407,
+          188
+        ]
+      },
+      "selected_nodule_id": "A",
+      "reference_calipers_xy": [
+        [
+          160,
+          164
+        ],
+        [
+          320,
+          164
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          160,
+          164
+        ],
+        [
+          320,
+          164
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        -0.1,
+        -0.1
+      ],
+      "simulated_observed_length_mm": 16.0,
+      "border_assessable": true
+    },
+    {
+      "frame_id": "S04",
+      "simulated_month": 18,
+      "image": "images/S04.png",
+      "overlay": "overlays/S04.png",
+      "view": "longitudinal",
+      "description": "Same lesion, center slice",
+      "simulator_slice_offset_mm": 0.0,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S04_A.png",
+        "B": "masks/S04_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          234,
+          164
+        ],
+        "B": [
+          401,
+          188
+        ]
+      },
+      "selected_nodule_id": "A",
+      "reference_calipers_xy": [
+        [
+          148,
+          164
+        ],
+        [
+          320,
+          164
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          148,
+          164
+        ],
+        [
+          320,
+          164
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        0.0,
+        0.0
+      ],
+      "simulated_observed_length_mm": 17.2,
+      "border_assessable": true
+    },
+    {
+      "frame_id": "S05",
+      "simulated_month": 6,
+      "image": "images/S05.png",
+      "overlay": "overlays/S05.png",
+      "view": "longitudinal",
+      "description": "One endpoint placed outside the contour",
+      "simulator_slice_offset_mm": 3.8,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S05_A.png",
+        "B": "masks/S05_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          239,
+          164
+        ],
+        "B": [
+          406,
+          188
+        ]
+      },
+      "selected_nodule_id": "A",
+      "reference_calipers_xy": [
+        [
+          178,
+          164
+        ],
+        [
+          300,
+          164
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          178,
+          164
+        ],
+        [
+          313,
+          164
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        0.0,
+        -1.3
+      ],
+      "simulated_observed_length_mm": 13.5,
+      "border_assessable": true
+    },
+    {
+      "frame_id": "S06",
+      "simulated_month": 6,
+      "image": "images/S06.png",
+      "overlay": "overlays/S06.png",
+      "view": "longitudinal",
+      "description": "Adjacent nodule selected",
+      "simulator_slice_offset_mm": 3.8,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S06_A.png",
+        "B": "masks/S06_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          236,
+          164
+        ],
+        "B": [
+          403,
+          188
+        ]
+      },
+      "selected_nodule_id": "B",
+      "reference_calipers_xy": [
+        [
+          368,
+          188
+        ],
+        [
+          438,
+          188
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          368,
+          188
+        ],
+        [
+          438,
+          188
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        0.0,
+        0.0
+      ],
+      "simulated_observed_length_mm": 7.0,
+      "border_assessable": true
+    },
+    {
+      "frame_id": "S07",
+      "simulated_month": 6,
+      "image": "images/S07.png",
+      "overlay": "overlays/S07.png",
+      "view": "longitudinal",
+      "description": "Far border obscured by simulated loss of signal",
+      "simulator_slice_offset_mm": 3.8,
+      "pixel_spacing_mm_xy": [
+        0.1,
+        0.1
+      ],
+      "masks": {
+        "A": "masks/S07_A.png",
+        "B": "masks/S07_B.png"
+      },
+      "nodule_centers_px": {
+        "A": [
+          241,
+          164
+        ],
+        "B": [
+          408,
+          188
+        ]
+      },
+      "selected_nodule_id": "A",
+      "reference_calipers_xy": [
+        [
+          180,
+          164
+        ],
+        [
+          302,
+          164
+        ]
+      ],
+      "observed_calipers_xy": [
+        [
+          180,
+          164
+        ],
+        [
+          302,
+          164
+        ]
+      ],
+      "signed_distance_to_mask_edge_mm": [
+        0.0,
+        0.0
+      ],
+      "simulated_observed_length_mm": 12.2,
+      "border_assessable": false
+    }
+  ]
+}

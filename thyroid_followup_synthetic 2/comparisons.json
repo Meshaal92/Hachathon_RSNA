@@ -1,0 +1,66 @@
+{
+  "comparisons": [
+    {
+      "prior_id": "S00",
+      "current_id": "S01",
+      "identity": "same_nodule",
+      "slice": "same_slice",
+      "caliper": "on_boundary",
+      "example": "Repeat acquisition"
+    },
+    {
+      "prior_id": "S00",
+      "current_id": "S02",
+      "identity": "same_nodule",
+      "slice": "different_slice",
+      "caliper": "on_boundary",
+      "example": "Different slice, correct endpoints"
+    },
+    {
+      "prior_id": "S00",
+      "current_id": "S03",
+      "identity": "same_nodule",
+      "slice": "different_slice",
+      "caliper": "on_boundary",
+      "example": "Intermediate visit for the drift demonstration"
+    },
+    {
+      "prior_id": "S00",
+      "current_id": "S04",
+      "identity": "same_nodule",
+      "slice": "different_slice",
+      "caliper": "on_boundary",
+      "example": "Center slice appears larger although the 3D object is unchanged"
+    },
+    {
+      "prior_id": "S00",
+      "current_id": "S05",
+      "identity": "same_nodule",
+      "slice": "same_slice",
+      "caliper": "endpoint_outside",
+      "example": "Caliper placement error only"
+    },
+    {
+      "prior_id": "S00",
+      "current_id": "S06",
+      "identity": "different_nodule",
+      "slice": "not_applicable",
+      "caliper": "on_boundary",
+      "example": "Correct endpoints over the wrong lesion"
+    },
+    {
+      "prior_id": "S00",
+      "current_id": "S07",
+      "identity": "same_nodule",
+      "slice": "same_slice",
+      "caliper": "unassessable",
+      "example": "One border is obscured in the displayed pixels"
+    }
+  ],
+  "drift_series": [
+    "S00",
+    "S02",
+    "S03",
+    "S04"
+  ]
+}
