@@ -57,6 +57,14 @@ if isinstance(prior_length, (int, float)) and isinstance(followup_length, (int, 
 else:
     st.metric("Observed measurement difference", "Not available")
 
+if selected_label == "S00 → S04":
+    with st.expander("Why slice position changes the measurement"):
+        video_path = ROOT / "thyroid_slice_3d.mp4"
+        if video_path.is_file():
+            st.video(str(video_path))
+        else:
+            st.caption("The slice-position video is not available.")
+
 reveal = st.toggle("Reveal reference annotations", value=False)
 if reveal:
     st.subheader("Reference annotations")
